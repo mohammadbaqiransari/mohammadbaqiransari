@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/mohammadbaqiransari">
-  <img src="./assets/terminal.svg?v=2" alt="CMD Profile" width="100%" />
+  <img src="./assets/terminal.svg?v=4" alt="CMD Profile" width="100%" />
 </a>
 
 <br/>
@@ -16,7 +16,7 @@
 - 🔭 I’m currently working on **MediSort & NexusStudy**
 - 🌱 I’m currently learning **Next.js, FastAPI, ROS 2, YOLOv8, PostgreSQL**
 - 👯 I’m looking to collaborate on **AI/ML Models, Edge Robotics & Open-Source Web Apps**
-- 📫 How to reach me **[mohammadbaqir9292@gmail.com](mailto:mohammadbaqir9292@gmail.com)**
+- 📫 How to reach me **[mbasystemsdev@gmail.com](mailto:mbasystemsdev@gmail.com)**
 
 ---
 
@@ -43,9 +43,11 @@
 
 <h3 align="center">📫 Connect With Me</h3>
 <p align="center">
-  <a href="mailto:mohammadbaqir9292@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-mohammadbaqir9292%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+  <a href="mailto:mbasystemsdev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-mbasystemsdev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/mohammadbaqiransari" target="_blank">
-    <img src="
+    <img src="https://img.shields.io/badge/LinkedIn-mohammadbaqiransari-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
