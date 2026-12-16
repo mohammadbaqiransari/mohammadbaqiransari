@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/mohammadbaqiransari">
-  <img src="./assets/terminal.svg" alt="CMD Profile" width="100%" />
+  <img src="./assets/terminal.svg?v=2" alt="CMD Profile" width="100%" />
 </a>
 
 <br/>
@@ -48,6 +48,4 @@
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/mohammadbaqiransari" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-mohammadbaqiransari-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+    <img src="
