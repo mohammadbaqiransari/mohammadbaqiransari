@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/mohammadbaqiransari">
-  <img src="./assets/terminal.svg?v=4" alt="CMD Profile" width="100%" />
+  <img src="./assets/terminal.svg?v=6" alt="CMD Profile" width="100%" />
 </a>
 
 <br/>
