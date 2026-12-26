@@ -1,53 +1,27 @@
 <div align="center">
 
 <a href="https://github.com/mohammadbaqiransari">
-  <img src="./assets/terminal.svg?v=6" alt="CMD Profile" width="100%" />
+  <img src="./assets/terminal.svg?v=7" alt="Animated terminal introducing Mohammad Baqir Ansari" width="100%" />
 </a>
 
-<br/>
-
 <h1>Hi 👋, I'm Mohammad Baqir Ansari</h1>
-<h3>B.Tech CSE (AI & ML) Student | AI Systems & Full-Stack Developer</h3>
+<h3>B.Tech CSE (AI &amp; ML) student · AI systems &amp; full-stack developer</h3>
+
+<a href="mailto:mbasystemsdev@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say_hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+<a href="https://www.linkedin.com/in/mohammadbaqiransari"><img src="https://img.shields.io/badge/LinkedIn-Connect-0891B2?style=for-the-badge" alt="LinkedIn" /></a>
 
 </div>
 
 ---
 
-- 🔭 I’m currently working on **MediSort & NexusStudy**
-- 🌱 I’m currently learning **Next.js, FastAPI, ROS 2, YOLOv8, PostgreSQL**
-- 👯 I’m looking to collaborate on **AI/ML Models, Edge Robotics & Open-Source Web Apps**
-- 📫 How to reach me **[mbasystemsdev@gmail.com](mailto:mbasystemsdev@gmail.com)**
+### 🚀 What I'm up to
 
----
+- 🔭 Working on **MediSort** and **NexusStudy**
+- 🌱 Learning **Next.js, FastAPI, ROS 2, YOLOv8 and PostgreSQL**
+- 👯 Open to collaborating on **AI/ML models, edge robotics and open-source web apps**
 
-<h3 align="center">🛠️ Languages and Tools</h3>
+### 🛠️ Languages and tools
+
 <p align="center">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-</p>
-
-<br/>
-
-<h3 align="center">📫 Connect With Me</h3>
-<p align="center">
-  <a href="mailto:mbasystemsdev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-mbasystemsdev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/mohammadbaqiransari" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-mohammadbaqiransari-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,php,html,css,tailwind,react,nextjs,fastapi,postgres,opencv,ros,linux,git&perline=9" alt="C, C++, Java, Python, JavaScript, PHP, HTML, CSS, Tailwind, React, Next.js, FastAPI, PostgreSQL, OpenCV, ROS, Linux, Git" />
 </p>
