@@ -1,115 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 535" width="100%" height="100%">
-  <defs>
-    <style>
-      @keyframes fadeIn {
-        from { opacity: 0; }
-        to { opacity: 1; }
-      }
-      @keyframes blink {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
-      }
-      @keyframes quoteCycle {
-        0%, 22% { opacity: 1; }
-        25%, 100% { opacity: 0; }
-      }
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 560" width="100%" role="img" aria-label="Animated command prompt introducing Mohammad Baqir Ansari">
+<defs>
+<linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="840" y2="560">
+<stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 420 280" to="360 420 280" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.8"><stop offset="0" stop-color="#4c1d95" stop-opacity="0.35"/><stop offset="1" stop-color="#4c1d95" stop-opacity="0"/></radialGradient>
+<clipPath id="c1"><rect x="164" y="87" height="22" width="0"><animate attributeName="width" values="0;8;16;24;32;40;48;56;64;72;80;88" calcMode="discrete" begin="0.60s" dur="0.60s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="164" y="196" height="22" width="0"><animate attributeName="width" values="0;8;16;24;32;40;48;56;64;72;80;88;96;104;112;120;128;136;144;152;160;168;176;184;192;200;208;216;224;232" calcMode="discrete" begin="2.25s" dur="1.59s" fill="freeze"/></rect></clipPath>
+<clipPath id="c3"><rect x="164" y="328" height="22" width="0"><animate attributeName="width" values="0;8;16;24;32;40;48;56;64;72;80;88;96;104;112;120;128" calcMode="discrete" begin="5.05s" dur="0.88s" fill="freeze"/></rect></clipPath>
+<clipPath id="c4"><rect x="164" y="414" height="22" width="0"><animate attributeName="width" values="0;8;16;24;32;40;48;56;64;72;80;88;96;104;112;120;128;136" calcMode="discrete" begin="6.83s" dur="0.94s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect x="2" y="2" width="836" height="556" rx="12" fill="#090b16"/>
+<rect x="2" y="2" width="836" height="556" rx="12" fill="url(#glow)"/>
+<path d="M2 36H838" stroke="#252a45"/>
+<g font-family="Consolas,'Cascadia Mono',Menlo,'Courier New',monospace" font-size="14">
+<text x="20" y="24" fill="#67e8f9" font-weight="bold">C:\</text>
+<text x="54" y="24" fill="#d5d9ee">Command Prompt - baqir.exe</text>
+<text x="744" y="24" fill="#8b93b8" xml:space="preserve">—   □   ✕</text>
+<g opacity="0"><text x="24" y="66" fill="#6b7299">(c) Mohammad Baqir Ansari. All rights reserved.</text><animate attributeName="opacity" from="0" to="1" begin="0.10s" dur="0.35s" fill="freeze"/></g>
 
-      .window { fill: #0c0c0c; stroke: #333333; stroke-width: 1; rx: 6px; }
-      .titlebar { fill: #ffffff; rx: 6px; }
-      .title-text { fill: #000000; font-family: "Segoe UI", Tahoma, sans-serif; font-size: 12px; }
-      .win-btn { fill: #000000; font-family: "Segoe UI", sans-serif; font-size: 11px; text-anchor: middle; }
-      
-      .font { font-family: "Consolas", "Lucida Console", "Courier New", monospace; font-size: 13.5px; }
-      .sys { fill: #888888; }
-      .prompt { fill: #cccccc; }
-      .cmd { fill: #ffffff; font-weight: bold; }
-      .label { fill: #3b78ff; font-weight: bold; }
-      .val { fill: #cccccc; }
-      .green { fill: #16c60c; }
-      .link { fill: #61d6d6; }
-      .quote-text { fill: #f9f1a5; font-style: italic; }
+<g opacity="0"><text x="24" y="102" fill="#8b93b8" textLength="128">C:\Users\Baqir&gt;</text><animate attributeName="opacity" from="0" to="1" begin="0.40s" dur="0.35s" fill="freeze"/></g>
+<g clip-path="url(#c1)"><text x="164" y="102" fill="#ffffff" font-weight="bold" textLength="88">whoami /all</text></g>
+<g opacity="0"><text x="24" y="128" fill="#7aa2ff" font-weight="bold">Name</text><text x="132" y="128" fill="#d5d9ee">Mohammad Baqir Ansari</text><animate attributeName="opacity" from="0" to="1" begin="1.41s" dur="0.35s" fill="freeze"/></g>
+<g opacity="0"><text x="24" y="151" fill="#7aa2ff" font-weight="bold">Education</text><text x="132" y="151" fill="#d5d9ee">B.Tech CSE (AI &amp; ML), SVKM NMIMS Global University</text><animate attributeName="opacity" from="0" to="1" begin="1.55s" dur="0.35s" fill="freeze"/></g>
+<g opacity="0"><text x="24" y="174" fill="#7aa2ff" font-weight="bold">Focus</text><text x="132" y="174" fill="#4ade80">AI Systems, Edge Robotics &amp; Full-Stack Web</text><animate attributeName="opacity" from="0" to="1" begin="1.71s" dur="0.35s" fill="freeze"/></g>
 
-      .step-1 { animation: fadeIn 0.4s ease-in forwards; opacity: 0; }
-      .step-2 { animation: fadeIn 0.4s ease-in 0.5s forwards; opacity: 0; }
-      .step-3 { animation: fadeIn 0.4s ease-in 1.0s forwards; opacity: 0; }
-      .step-4 { animation: fadeIn 0.4s ease-in 1.5s forwards; opacity: 0; }
-      .step-5 { animation: fadeIn 0.4s ease-in 2.0s forwards; opacity: 0; }
-      .step-6 { animation: fadeIn 0.4s ease-in 2.5s forwards; opacity: 0; }
-      .cursor { fill: #cccccc; animation: blink 1s infinite; }
+<g opacity="0"><text x="24" y="211" fill="#8b93b8" textLength="128">C:\Users\Baqir&gt;</text><animate attributeName="opacity" from="0" to="1" begin="2.05s" dur="0.35s" fill="freeze"/></g>
+<g clip-path="url(#c2)"><text x="164" y="211" fill="#ffffff" font-weight="bold" textLength="232">dir /b C:\Skills_And_Projects</text></g>
+<g opacity="0"><text x="24" y="237" fill="#7aa2ff" font-weight="bold">Languages</text><text x="132" y="237" fill="#d5d9ee">Python, Java, C, C++, JavaScript, PHP</text><animate attributeName="opacity" from="0" to="1" begin="4.05s" dur="0.35s" fill="freeze"/></g>
+<g opacity="0"><text x="24" y="260" fill="#7aa2ff" font-weight="bold">Web &amp; AI</text><text x="132" y="260" fill="#d5d9ee">Next.js, React, Tailwind, FastAPI, PostgreSQL</text><animate attributeName="opacity" from="0" to="1" begin="4.20s" dur="0.35s" fill="freeze"/></g>
+<g opacity="0"><text x="24" y="283" fill="#7aa2ff" font-weight="bold">Vision</text><text x="132" y="283" fill="#d5d9ee">OpenCV, YOLOv8, ROS 2</text><animate attributeName="opacity" from="0" to="1" begin="4.35s" dur="0.35s" fill="freeze"/></g>
+<g opacity="0"><text x="24" y="306" fill="#7aa2ff" font-weight="bold">Projects</text><text x="132" y="306" fill="#f0abfc">MediSort (SIH 2026 Team Lead), NexusStudy, Pathfinder</text><animate attributeName="opacity" from="0" to="1" begin="4.50s" dur="0.35s" fill="freeze"/></g>
 
-      .q1 { opacity: 0; animation: quoteCycle 16s infinite 2.2s; }
-      .q2 { opacity: 0; animation: quoteCycle 16s infinite 6.2s; }
-      .q3 { opacity: 0; animation: quoteCycle 16s infinite 10.2s; }
-      .q4 { opacity: 0; animation: quoteCycle 16s infinite 14.2s; }
-    </style>
-  </defs>
+<g opacity="0"><text x="24" y="343" fill="#8b93b8" textLength="128">C:\Users\Baqir&gt;</text><animate attributeName="opacity" from="0" to="1" begin="4.85s" dur="0.35s" fill="freeze"/></g>
+<g clip-path="url(#c3)"><text x="164" y="343" fill="#ffffff" font-weight="bold" textLength="128">type contact.txt</text></g>
+<g opacity="0"><text x="24" y="369" fill="#7aa2ff" font-weight="bold">Gmail</text><text x="132" y="369" fill="#67e8f9">mbasystemsdev@gmail.com</text><animate attributeName="opacity" from="0" to="1" begin="6.13s" dur="0.35s" fill="freeze"/></g>
+<g opacity="0"><text x="24" y="392" fill="#7aa2ff" font-weight="bold">LinkedIn</text><text x="132" y="392" fill="#67e8f9">linkedin.com/in/mohammadbaqiransari</text><animate attributeName="opacity" from="0" to="1" begin="6.28s" dur="0.35s" fill="freeze"/></g>
 
-  <rect width="838" height="533" x="1" y="1" class="window" />
+<g opacity="0"><text x="24" y="429" fill="#8b93b8" textLength="128">C:\Users\Baqir&gt;</text><animate attributeName="opacity" from="0" to="1" begin="6.63s" dur="0.35s" fill="freeze"/></g>
+<g clip-path="url(#c4)"><text x="164" y="429" fill="#ffffff" font-weight="bold" textLength="136">echo %TECH_QUOTE%</text></g>
+<g opacity="0"><text x="24" y="456" fill="#fde68a" font-style="italic">"First, solve the problem. Then, write the code." - John Johnson</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="16s" begin="7.97s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="24" y="456" fill="#fde68a" font-style="italic">"Talk is cheap. Show me the code." - Linus Torvalds</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="16s" begin="11.96s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="24" y="456" fill="#fde68a" font-style="italic">"Programs must be written for people to read." - Harold Abelson</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="16s" begin="15.96s" repeatCount="indefinite"/></g>
+<g opacity="0"><text x="24" y="456" fill="#fde68a" font-style="italic">"Simplicity is the soul of efficiency." - Austin Freeman</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="16s" begin="19.96s" repeatCount="indefinite"/></g>
 
-  <path d="M1,7 Q1,1 7,1 L832,1 Q838,1 838,7 L838,30 L1,30 Z" class="titlebar" />
-  <rect x="12" y="8" width="16" height="14" fill="#0c0c0c" rx="1" />
-  <text x="14" y="18" fill="#ffffff" font-family="Consolas, monospace" font-size="9px" font-weight="bold">C:\</text>
-  <text x="36" y="19" class="title-text">Command Prompt - baqir.exe</text>
-
-  <text x="745" y="19" class="win-btn">—</text>
-  <text x="782" y="19" class="win-btn">☐</text>
-  <text x="818" y="19" class="win-btn">✕</text>
-
-  <g class="font step-1">
-    <text x="20" y="64" class="sys">(c) Mohammad Baqir Ansari. All rights reserved.</text>
-  </g>
-
-  <g class="font step-2">
-    <text x="20" y="100" class="prompt">C:\Users\Baqir&gt;</text>
-    <text x="140" y="100" class="cmd">whoami /all</text>
-
-    <text x="20" y="125" class="label">Name      :</text>
-    <text x="120" y="125" class="val">Mohammad Baqir Ansari</text>
-
-    <text x="20" y="147" class="label">Education :</text>
-    <text x="120" y="147" class="val">B.Tech CSE (AI &amp; ML) @ SVKM NMIMS Global University</text>
-
-    <text x="20" y="169" class="label">Focus     :</text>
-    <text x="120" y="169" class="green">AI Systems, Edge Robotics &amp; Full-Stack Web</text>
-  </g>
-
-  <g class="font step-3">
-    <text x="20" y="208" class="prompt">C:\Users\Baqir&gt;</text>
-    <text x="140" y="208" class="cmd">dir /b C:\Skills_And_Projects</text>
-
-    <text x="20" y="233" class="label">Languages :</text>
-    <text x="120" y="233" class="val">Python, Java, C, C++, JavaScript, PHP</text>
-
-    <text x="20" y="255" class="label">Web &amp; AI  :</text>
-    <text x="120" y="255" class="val">Next.js, React, Tailwind CSS, FastAPI, PostgreSQL, OpenCV, YOLOv8, ROS 2</text>
-
-    <text x="20" y="277" class="label">Projects  :</text>
-    <text x="120" y="277" class="val">MediSort (SIH 2026 Team Lead) | NexusStudy | Pathfinder</text>
-  </g>
-
-  <g class="font step-4">
-    <text x="20" y="316" class="prompt">C:\Users\Baqir&gt;</text>
-    <text x="140" y="316" class="cmd">type contact.txt</text>
-
-    <text x="20" y="341" class="label">Gmail     :</text>
-    <text x="120" y="341" class="link">mbasystemsdev@gmail.com</text>
-
-    <text x="20" y="363" class="label">LinkedIn  :</text>
-    <text x="120" y="363" class="link">linkedin.com/in/mohammadbaqiransari</text>
-  </g>
-
-  <g class="font step-5">
-    <text x="20" y="402" class="prompt">C:\Users\Baqir&gt;</text>
-    <text x="140" y="402" class="cmd">echo %TECH_QUOTE%</text>
-
-    <text x="20" y="427" class="quote-text q1">"First, solve the problem. Then, write the code." — John Johnson</text>
-    <text x="20" y="427" class="quote-text q2">"Talk is cheap. Show me the code." — Linus Torvalds</text>
-    <text x="20" y="427" class="quote-text q3">"Programs must be written for people to read." — Harold Abelson</text>
-    <text x="20" y="427" class="quote-text q4">"Simplicity is the soul of efficiency." — Austin Freeman</text>
-  </g>
-
-  <g class="font step-6">
-    <text x="20" y="476" class="prompt">C:\Users\Baqir&gt;</text>
-    <rect x="140" y="478" width="9" height="2.5" class="cursor" />
-  </g>
+<g opacity="0"><text x="24" y="512" fill="#8b93b8" textLength="128">C:\Users\Baqir&gt;</text><rect x="164" y="500" width="9" height="15" fill="#67e8f9"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect><animate attributeName="opacity" from="0" to="1" begin="8.77s" dur="0.35s" fill="freeze"/></g>
+</g>
+<rect x="2" y="2" width="836" height="556" rx="12" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
 </svg>
