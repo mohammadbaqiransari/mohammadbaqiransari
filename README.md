@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="https://github.com/mohammadbaqiransari">
-  <img src="./assets/terminal.svg?v=8" alt="Animated terminal introducing Mohammad Baqir Ansari" width="100%" />
+<a href="https://raw.githubusercontent.com/mohammadbaqiransari/mohammadbaqiransari/main/assets/terminal.svg">
+  <img src="./assets/terminal.svg?v=10" alt="Animated terminal with Bit the robot. Click to meet him." width="100%" />
 </a>
 
 <h1>Hi 👋, I'm Mohammad Baqir Ansari</h1>
