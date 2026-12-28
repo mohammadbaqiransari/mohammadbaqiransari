@@ -14,6 +14,25 @@
 
 ---
 
+### 🤝 Organisations I contribute to
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.vetra.co.in"><img src="https://github.com/vetra-orgg.png?size=120" width="90" alt="Vetra" /></a>
+      <br/><b>Vetra</b><br/>
+      Offline-first livestock health and outbreak surveillance platform
+      <br/><a href="https://github.com/vetra-orgg/vetra-releases">Releases</a> · <a href="https://github.com/vetra-orgg">GitHub</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/meld-app"><img src="https://github.com/meld-app.png?size=120" width="90" alt="MELD" /></a>
+      <br/><b>MELD</b><br/>
+      Local, offline file transformation studios for macOS and Android
+      <br/><a href="https://github.com/meld-app/meld-mac">macOS</a> · <a href="https://github.com/meld-app/meld-android">Android</a>
+    </td>
+  </tr>
+</table>
+
 ### 🚀 What I'm up to
 
 - 🔭 Working on **MediSort** and **NexusStudy**
@@ -23,5 +42,21 @@
 ### 🛠️ Languages and tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,php,html,css,tailwind,react,nextjs,fastapi,postgres,opencv,ros,linux,git&perline=9" alt="C, C++, Java, Python, JavaScript, PHP, HTML, CSS, Tailwind, React, Next.js, FastAPI, PostgreSQL, OpenCV, ROS, Linux, Git" />
+  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" width="48" alt="C" /></a>
+  <a href="https://isocpp.org"><img src="https://skillicons.dev/icons?i=cpp" width="48" alt="C++" /></a>
+  <a href="https://dev.java"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java" /></a>
+  <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=py" width="48" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" /></a>
+  <a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php" width="48" alt="PHP" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS" /></a>
+  <a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" /></a>
+  <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /></a>
+  <a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" /></a>
+  <a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="48" alt="FastAPI" /></a>
+  <a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" /></a>
+  <a href="https://opencv.org"><img src="https://skillicons.dev/icons?i=opencv" width="48" alt="OpenCV" /></a>
+  <a href="https://www.ros.org"><img src="https://skillicons.dev/icons?i=ros" width="48" alt="ROS" /></a>
+  <a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" /></a>
+  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /></a>
 </p>
