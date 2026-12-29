@@ -14,7 +14,7 @@
 
 ---
 
-### 🤝 Organisations I contribute to
+### 🤝 Also a part of
 
 <table align="center">
   <tr>
