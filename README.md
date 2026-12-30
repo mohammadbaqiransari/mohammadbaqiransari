@@ -18,13 +18,19 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
+      <a href="https://github.com/preqo-app"><img src="https://github.com/preqo-app.png?size=120" width="90" alt="PREQO" /></a>
+      <br/><b>PREQO</b> · Team Lead<br/>
+      Free study planner that reschedules missed sessions and explains why
+      <br/><a href="https://github.com/preqo-app">GitHub</a>
+    </td>
+    <td align="center" width="33%">
       <a href="https://www.vetra.co.in"><img src="https://github.com/vetra-orgg.png?size=120" width="90" alt="Vetra" /></a>
       <br/><b>Vetra</b><br/>
       Offline-first livestock health and outbreak surveillance platform
       <br/><a href="https://github.com/vetra-orgg/vetra-releases">Releases</a> · <a href="https://github.com/vetra-orgg">GitHub</a>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://github.com/meld-app"><img src="https://github.com/meld-app.png?size=120" width="90" alt="MELD" /></a>
       <br/><b>MELD</b><br/>
       Local, offline file transformation studios for macOS and Android
@@ -35,8 +41,8 @@
 
 ### 🚀 What I'm up to
 
-- 🔭 Working on **MediSort** and **NexusStudy**
-- 🌱 Learning **Next.js, FastAPI, ROS 2, YOLOv8 and PostgreSQL**
+- 🔭 Working on **MediSort** and **PREQO**
+- 🌱 Learning **ROS 2 and YOLOv8**
 - 👯 Open to collaborating on **AI/ML models, edge robotics and open-source web apps**
 
 ### 🛠️ Languages and tools
